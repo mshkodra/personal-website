@@ -1,7 +1,10 @@
+html {
+    scrollbar-gutter: stable;
+}
+
 body {
-    font-family: 'Latin Modern Roman', 'Computer Modern', Georgia, 'Times New Roman', Times, serif;
-    font-size: 18px;
-    line-height: 1.5;
+    font-size: 16px;
+    line-height: 1.4;
     margin: 0;
     padding: 0;
     background: #fdfdfd;
@@ -15,7 +18,7 @@ body {
 }
 
 h1 {
-    font-size: 26px;
+    font-size: 1.5em;
     font-weight: 700;
     margin: 0;
     color: #1a1a1a;
@@ -80,7 +83,7 @@ a:hover {
 }
 
 .aside {
-    font-size: 14px;
+    font-size: 13px;
     opacity: 0.6;
     margin-top: -0.6em;
 }
@@ -89,7 +92,7 @@ a:hover {
    list item's title on the same line instead of wrapping to its own. */
 .comment {
     opacity: 0.6;
-    font-size: 15px;
+    font-size: 14px;
 }
 
 .comment::before {
@@ -103,7 +106,7 @@ a:hover {
     display: block;
     margin-left: 40px;
     opacity: 0.6;
-    font-size: 15px;
+    font-size: 14px;
 }
 
 .comment-block::before {
@@ -119,9 +122,10 @@ a:hover {
 }
 
 .section-label {
-    font-size: 18px;
+    font-size: 1.17em;
+    font-weight: 700;
     color: #1a1a1a;
-    margin: 1.2em 0 0.4em 0;
+    margin: 1em 0;
 }
 
 /* A single row instead of a stacked bulleted list -- three one-word links
@@ -156,7 +160,7 @@ a:hover {
 
 .post-date {
     color: #777;
-    font-size: 16px;
+    font-size: 14px;
     margin-left: 0.6em;
 }
 
@@ -180,7 +184,7 @@ a:hover {
 }
 
 .post h2 {
-    font-size: 20px;
+    font-size: 1.17em;
     font-weight: 700;
     margin: 1.8em 0 0.5em 0;
 }
@@ -196,7 +200,7 @@ a:hover {
     background: #f5f5f5;
     padding: 0.8em 1em;
     overflow-x: auto;
-    font-size: 15px;
+    font-size: 14px;
     line-height: 1.45;
 }
 
@@ -253,7 +257,7 @@ a:hover {
    an instruction. Wraps to its own line on narrow screens. */
 .vote-note {
     color: #777;
-    font-size: 16px;
+    font-size: 14px;
     font-style: italic;
     margin-left: 0.4em;
 }
